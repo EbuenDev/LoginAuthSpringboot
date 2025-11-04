@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <!-- Link your CSS -->
+    <link th:href="@{/css/style.css}" rel="stylesheet">
+</head>
+<body>
+
+
+    <div class="card">
+        <h1 class="title">Login</h1>
+        <p class="description">Enter website description</p>
+
+        <!-- Login form -->
+        <form th:action="@{/login}" method="post" class="form">
+
+            <!-- Error message -->
+            <p th:if="${param.error}" class="error-message" style="color:red;">
+                Invalid username or password
+            </p>
+
+            <!-- Username -->
+            <label for="username" class="label">Username</label>
+            <input id="username" 
+                   type="text" 
+                   name="username" 
+                   placeholder="your username" 
+                   class="input-field" 
+                   required>
+            <small id="email-error" class="error-message"></small>
+            <br>
+
+            <!-- Password -->
+            <label for="password" class="label">Password</label>
+            <input id="password" 
+                   type="password" 
+                   name="password" 
+                   placeholder="your password" 
+                   class="input-field" 
+                   required>
+            <small id="password-error" class="error-message"></small>
+
+            <!-- Forgot password + Register -->
+            <div class="forgot">
+                <a th:href="@{/forgot-password}">Forgot password?</a>
+            </div>
+
+            <!-- Submit button -->
+            <button id="login-btn" 
+                    type="submit" 
+                    class="submit-button">Login</button>
+
+            <a th:href="@{/register}" class="redirect">Create an account</a>
+            <br>
+        </form>
+    </div>
+
+    <!-- JS file -->
+    <script th:src="@{/js/script.js}"></script>
+</body>
+</html>
+
+
+    <script th:src="@{/js/script.js}"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #3a7bd5, #3a6073);
+}
+
+/* Login card */
+.card {
+    background: #ffffff;
+    width: 360px;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Title and description */
+.title {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.description {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+/* Labels and inputs */
+.label {
+    display: block;
+    text-align: left;
+    font-size: 0.9rem;
+    color: #444;
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+}
+
+.input-field {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1.5px solid #ccc;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #3a7bd5;
+    box-shadow: 0 0 0 3px rgba(58, 123, 213, 0.2);
+}
+
+/* Error message */
+.error-message {
+    color: #d9534f;
+    font-size: 0.85rem;
+    text-align: left;
+    margin-bottom: 0.5rem;
+}
+
+/* Forgot password + Register links */
+.forgot,
+.redirect {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.forgot a,
+.redirect {
+    color: #3a7bd5;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.redirect {
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.forgot a:hover,
+.redirect:hover {
+    color: #2a5ca0;
+    text-decoration: underline;
+}
+
+/* Button */
+.submit-button {
+    width: 100%;
+    background: #3a7bd5;
+    color: #fff;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-button:hover {
+    background: #2a5ca0;
+    box-shadow: 0 4px 10px rgba(58, 123, 213, 0.3);
+}

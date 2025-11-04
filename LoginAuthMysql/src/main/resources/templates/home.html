@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <title>Home</title>
+</head>
+<body>
+    <h1>Welcome!</h1>
+    <p>You are logged in succesfully.</p>
+    <form th:action="@{/logout}" method="post">
+
+        <button id="login-btn"
+                type="submit" 
+                class="submit-button"
+                >Logout
+            </button>
+
+    </form>
+    
+</body>
+</html>
